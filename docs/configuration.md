@@ -32,10 +32,10 @@ documento. A Microsoft mantém o fluxo atualizado no
 
 ## Arquivo .env
 
-Copie o template:
+Copie o template. Se o `.env` já existir, o comando o mantém como está:
 
 ```sh
-cp .env.example .env
+[ -e .env ] || cp .env.example .env
 ```
 
 O conteúdo do `.env` deve ter esta forma exata:

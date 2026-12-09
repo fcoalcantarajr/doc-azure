@@ -83,7 +83,7 @@ Causa: o `uv` está ausente ou o terminal não recarregou o caminho do executáv
 
 Causa: `.env` está faltando, `AZDO_PAT` está vazio, ou uma linha que não é comentário em `.env` não contém `=`.
 
-1. Copie `.env.example` para `.env`.
+1. Se o `.env` não existir, copie `.env.example` para `.env`. Se já existir, não o substitua.
 2. Mantenha exatamente uma configuração `AZDO_PAT=...` com um PAT real.
 3. Execute `uv run --no-sync python scripts/setup.py` novamente.
 

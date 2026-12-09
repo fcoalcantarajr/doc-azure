@@ -59,8 +59,10 @@ Resultado esperado: o `uv` cria ou atualiza `.venv` e completa sem erro. Você n
 Ainda não tem um PAT? Siga [Criar o PAT](configuration.md#criar-o-pat) antes de
 copiar o arquivo.
 
+Se o `.env` já existir, o comando abaixo o mantém como está:
+
 ```sh
-cp .env.example .env
+[ -e .env ] || cp .env.example .env
 ```
 
 Abra `.env` em um editor de texto. Substitua o placeholder após `AZDO_PAT=` pelo seu PAT. Mantenha a configuração em uma linha:
